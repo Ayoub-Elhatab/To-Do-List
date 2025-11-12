@@ -1,11 +1,11 @@
-# 📝 To-Do List (Java Console App)
+# To-Do List (Java Console App)
 
 A simple **console-based To-Do List** application built with **Java** and **Maven**.  
 It allows users to create, list, update, and delete tasks — all saved locally in a JSON file.
 
 ---
 
-## 🚀 Features
+## Features
 
 - Add new tasks  
 - List all existing tasks  
@@ -16,7 +16,7 @@ It allows users to create, list, update, and delete tasks — all saved locally 
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **Language:** Java 17+  
 - **Build Tool:** Maven  
