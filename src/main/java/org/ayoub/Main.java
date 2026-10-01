@@ -75,7 +75,6 @@ public class Main {
 
     }
 
-
     private static void markTaskComplete() {
         System.out.print("Enter Task ID to mark complete: ");
         int id = scanner.nextInt();

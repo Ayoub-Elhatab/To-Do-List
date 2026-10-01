@@ -48,7 +48,6 @@ public class TaskManager {
             System.out.println("Task with ID " + id + " not found.");
             System.out.println();
         }
-
     }
 
     // list of tasks
@@ -63,7 +62,7 @@ public class TaskManager {
     }
 
 
-    // mark task as compeleted
+    // mark task as completed
     public void markTaskComplete(int id) {
         boolean found = false;
         for (Task task : tasks) {
@@ -85,7 +84,6 @@ public class TaskManager {
             System.out.println();
         }
     }
-
 
     // delete task
     public void deleteTask(int id) {
@@ -121,7 +119,6 @@ public class TaskManager {
         }catch (IOException e) {
             System.out.println("error saving task");
         }
-
     }
 
     public void loadTasksFromFile() {

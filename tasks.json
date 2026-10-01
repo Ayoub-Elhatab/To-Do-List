@@ -1,17 +1,22 @@
 [
   {
+    "id": 1,
+    "description": "Buy groceries",
+    "isCompleted": true
+  },
+  {
     "id": 2,
-    "description": "go to bed",
-    "isCompleted": false
+    "description": "Clean the room",
+    "isCompleted": true
   },
   {
     "id": 3,
-    "description": "shit",
+    "description": "Exercise",
     "isCompleted": false
   },
   {
     "id": 4,
-    "description": "delete",
+    "description": "Finish homework",
     "isCompleted": false
   }
 ]
